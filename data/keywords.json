@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-11T12:00:19.150615",
-  "nextUpdateAt": "2026-12-12T12:00:00",
+  "updatedAt": "2026-12-12T12:00:18.344220",
+  "nextUpdateAt": "2026-12-13T12:00:00",
   "items": [
     {
       "rank": 1,
       "keyword": "돋보기 탐험",
-      "prompt": "A minimalist flat design vector illustration of a young child, fully visible from head to toe, holding a magnifying glass. The child's entire body is centered in the frame, filling approximately 80% of the space, with a clean, even margin of solid deep green (#00B140) background on all four sides. The magnifying glass is positioned to subtly focus on a single ladybug on a leaf, with the ladybug's full form and the child's gentle expression visible. The illustration features a thick, confident black outline around all elements. Colors are saturated yet tasteful, with subtle 2-3 step cel-shading applied to give a light sense of volume, maintaining a simple vector art style. This image is intended for universal use in business presentations. No text, numbers, or watermarks are present. The style is clean, modern, and icon-like.",
-      "hashtags": "탐험,조사,분석,일러스트,아이,돋보기,PNG,vector,clipart,exploration",
+      "prompt": "Minimal flat design vector illustration of an explorer child, depicted in a clean, icon-like art style. The child, with their entire body visible and in full frame, is holding a magnifying glass to examine a small ladybug on a leaf. The magnifying glass subtly reflects the child's curious eye within its lens, showcasing specific physical interaction. The colors are saturated but tasteful, with soft 2-3 step cel-shading providing a light sense of volume, all outlined with a thick, confident, consistent black line. The subject fills approximately 80% of the 1:1 square canvas, with a clean, even margin of solid chroma key green (#00B140) background visible on all four sides. This is a universal design element suitable for business presentations. No text, numbers, or watermarks. No floor or shadow.",
+      "hashtags": "탐험, 돋보기, 어린이, 조사, 분석, 일러스트, character, png, illustration, icon",
       "type": "investigate"
     },
     {
       "rank": 2,
-      "keyword": "성장 나무",
-      "prompt": "A minimalist flat design vector illustration of a small, healthy sapling with its roots slightly visible just beneath the surface, fully depicted from the base of the trunk to the top of the leaves. The entire sapling is centered in a 1:1 square frame, occupying about 80% of the space, leaving a clean, even margin of solid deep green (#00B140) background on all four sides. A single drop of water is shown gently falling from a stylized, minimalistic watering can held just above the sapling, illustrating interaction without cropping. The illustration uses a thick, confident black outline and saturated, tasteful colors with subtle 2-3 step cel-shading for volume, embodying a simple vector art style. This image is suitable for universal business presentation use, free of any text or watermarks.",
-      "hashtags": "성장,발전,힐링,나무,일러스트,식물,PNG,vector,growth,clipart",
+      "keyword": "성장 새싹",
+      "prompt": "Minimal flat design vector illustration of a pair of hands gently cradling a small, vibrant green sprout emerging from soil. The hands and sprout are entirely within the frame, with the hands showcasing a nurturing physical interaction by cupping around the plant. The art style is clean and icon-like, using saturated but tasteful colors with soft 2-3 step cel-shading for subtle volume, all defined by a thick, confident, consistent black outline. The composition is centrally placed, with the subject occupying about 80% of the 1:1 square frame, ensuring a clean, even margin of solid chroma key green (#00B140) background on all sides. This is a versatile design element for presentations. No text, numbers, or watermarks. No floor or shadow.",
+      "hashtags": "성장, 새싹, 손, 힐링, 발전, 일러스트, plant, png, vector, growth",
       "type": "growth"
     },
     {
       "rank": 3,
-      "keyword": "협업 손잡이",
-      "prompt": "A minimalist flat design vector illustration of two children's hands, fully depicted and clasped together. The pair of hands is perfectly centered in a 1:1 square frame, occupying approximately 80% of the area, with a distinct, uniform margin of solid deep green (#00B140) background visible on all four sides. The interaction is the clasped grip itself, showing a simple, clear connection. The illustration features a thick, confident black outline and saturated, tasteful colors with subtle 2-3 step cel-shading to add a touch of volume, all within a simple vector art style. This graphic is designed for broad application in business presentations and contains no text or watermarks.",
-      "hashtags": "우정,협업,관계,손,일러스트,아이,PNG,vector,friendship,clipart",
+      "keyword": "우산 친구",
+      "prompt": "Minimal flat design vector illustration of two children sharing a single large umbrella, their entire figures fully visible and interacting closely. One child is holding the umbrella handle, and their heads are tilted slightly towards each other, implying shared experience or conversation, showcasing a specific physical interaction. The style is clean and icon-like, with saturated yet tasteful colors and soft 2-3 step cel-shading for a gentle sense of volume, all outlined with a thick, confident, consistent black line. The subjects are centered in a 1:1 square frame, filling about 80%, with a clean, even margin of solid chroma key green (#00B140) background on all four sides. This is a universal graphic for presentations. No text, numbers, or watermarks. No floor or shadow.",
+      "hashtags": "우정, 협업, 친구, 아이, 우산, 일러스트, friendship, png, cooperation, illustration",
       "type": "friendship"
     },
     {
       "rank": 4,
-      "keyword": "고민하는 아이",
-      "prompt": "A minimalist flat design vector illustration of a young child, fully visible from head to toe, sitting with their chin resting on their hand in a thoughtful pose. The child is centrally placed in a 1:1 square frame, occupying about 80% of the canvas, with a clean, even margin of solid deep green (#00B140) background on all four sides. The subtle interaction is the contemplative gesture of chin-resting. The artwork uses a thick, confident black outline and saturated, tasteful colors with subtle 2-3 step cel-shading to create a slight sense of volume, adhering to a simple vector art style. This image is intended for universal use in business presentations and is completely free of text or watermarks.",
-      "hashtags": "고민,생각,사고,아이,일러스트,어린이,PNG,vector,thinking,clipart",
+      "keyword": "고민 물음표",
+      "prompt": "Minimal flat design vector illustration of a person with their entire body visible, standing thoughtfully with a large, clear question mark floating near their head. The person's posture and slightly furrowed brow (simple, subtle expression) convey contemplation, representing a specific mental interaction. The art style is clean and icon-like, utilizing saturated but tasteful colors with soft 2-3 step cel-shading for minimal volume, all framed by a thick, confident, consistent black outline. The figure is centrally positioned, filling approximately 80% of the 1:1 square canvas, with a clean, even margin of solid chroma key green (#00B140) background visible on all four sides. This is a versatile element for presentations. No text, numbers, or watermarks. No floor or shadow.",
+      "hashtags": "고민, 생각, 물음표, 사람, 사고, 일러스트, thinking, png, question, icon",
       "type": "thinking"
     },
     {
       "rank": 5,
-      "keyword": "유레카 전구",
-      "prompt": "A minimalist flat design vector illustration of a single, stylized lightbulb, fully visible. The lightbulb is positioned centrally within a 1:1 square frame, filling approximately 80% of the space, with a clean, uniform margin of solid deep green (#00B140) background on all four sides. Inside the transparent bulb, a small, simple 'spark' or 'idea' symbol is subtly depicted, representing the moment of discovery. The illustration employs a thick, confident black outline and saturated, tasteful colors with subtle 2-3 step cel-shading for a slight sense of volume, in a simple vector art style. This image is designed for universal business presentation use and contains no text or watermarks.",
-      "hashtags": "발견,아이디어,영감,전구,일러스트,개념,PNG,vector,idea,clipart",
+      "keyword": "영감 전구",
+      "prompt": "Minimal flat design vector illustration of a single hand, fully visible and in frame, reaching towards a glowing lightbulb. The hand's gesture of reaching out or touching the bulb signifies the moment of discovery or inspiration, a specific physical interaction. The art style is clean and icon-like, featuring saturated but tasteful colors and soft 2-3 step cel-shading for a subtle sense of volume, all with a thick, confident, consistent black outline. The subject is centrally placed in a 1:1 square frame, occupying about 80% of the space, ensuring a clean, even margin of solid chroma key green (#00B140) background on all sides. This is a universal concept for presentations. No text, numbers, or watermarks. No floor or shadow.",
+      "hashtags": "발견, 아이디어, 영감, 전구, 손, 일러스트, idea, png, lightbulb, inspiration",
       "type": "discovery"
     }
   ]
